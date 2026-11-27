@@ -1,0 +1,19 @@
+Longitud_N;Algoritmo;Longitud_LCS;Tiempo_CPU_ms;Memoria_Pico_KB
+12;Recursivo;7;15.625;1.4
+12;Hirschberg;7;0.0;3.2
+12;Prog. Dinamica;7;0.0;1.58
+16;Recursivo;9;375.0;1.87
+16;Hirschberg;9;0.0;4.17
+16;Prog. Dinamica;9;0.0;2.62
+100;Recursivo;N/A;Timeout;N/A
+100;Hirschberg;58;0.0;6.51
+100;Prog. Dinamica;58;0.0;82.45
+500;Recursivo;N/A;Timeout;N/A
+500;Hirschberg;315;203.125;22.43
+500;Prog. Dinamica;315;359.375;2115.72
+1000;Recursivo;N/A;Timeout;N/A
+1000;Hirschberg;646;1484.375;55.7
+1000;Prog. Dinamica;646;2031.25;11744.92
+2000;Recursivo;N/A;Timeout;N/A
+2000;Hirschberg;1301;8015.625;142.18
+2000;Prog. Dinamica;1301;9281.25;54654.53
